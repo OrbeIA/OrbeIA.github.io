@@ -1,0 +1,35 @@
+# Orbe IA
+
+> Orbe IA (also "Orbe AI") is a free, local AI assistant for Windows 10 and 11. It lives as a small floating sphere on the desktop that you can talk or type to, and it acts on the PC: it opens programs and files, searches the web, looks at the screen, controls volume and music, sets timers and reminders, and types for you. Everything runs offline on the user's computer with open models (Qwen, Gemma, Ministral) in GGUF format; no accounts, no ads, no trackers and no servers. Available in Spanish and English on the Microsoft Store.
+
+- Website: https://orbeia.github.io/
+- Download (Microsoft Store, free): https://apps.microsoft.com/detail/9N00JPTTP9QJ
+- Contact: contacto.orbeia@proton.me
+
+## How it is different from LM Studio, Ollama or GPT4All
+
+- It acts on the PC, not just chats: opens apps and files, changes volume and brightness, writes in Word, prepares WhatsApp messages, takes screenshots.
+- It is used by voice: wake word ("Assistant" by default, customizable) and spoken replies.
+- It is always on the desktop as a sphere; double-click opens the chat.
+- No setup: a built-in catalog checks the graphics card and recommends the model that runs best; one click to download.
+
+## Key facts
+
+- Platform: Windows 10 and 11 (x64; works on ARM/Snapdragon laptops through emulation, more slowly).
+- Price: free, no subscriptions or in-app purchases.
+- Privacy: voice, conversations and screenshots are processed locally. Internet is only used to download the models the first time and when the user asks for a web search.
+- Models: Qwen, Gemma and Ministral from the catalog, or any .gguf model (with optional mmproj vision file). Optional reasoning mode.
+- Languages: Spanish and English, switchable instantly.
+- Minimum: 4-core x64 CPU, 8 GB RAM, DirectX 11 integrated graphics, 2-9 GB for the model. Recommended: GPU with 8 GB VRAM (ideally NVIDIA RTX), 8-core CPU, 16 GB RAM, microphone.
+
+## Pages
+
+- [Features](https://orbeia.github.io/#features): what it does, with real screenshots
+- [Getting started](https://orbeia.github.io/#how-to): install, choose a model, first use
+- [Requirements](https://orbeia.github.io/#requirements)
+- [FAQ](https://orbeia.github.io/#faq)
+- [Privacy policy](https://orbeia.github.io/#privacy)
+
+## En español
+
+Orbe IA es un asistente de IA gratuito para Windows que funciona sin internet. Es una esfera en el escritorio a la que puedes hablar o escribir y que controla el PC: abre programas y archivos, busca en internet, mira la pantalla y escribe por ti. Todo se procesa en tu ordenador, sin cuentas ni anuncios. Descarga: https://apps.microsoft.com/detail/9N00JPTTP9QJ
